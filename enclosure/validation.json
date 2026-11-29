@@ -1,0 +1,223 @@
+{
+  "revision": "zip-tie-mount-r3",
+  "units": "mm",
+  "parts": {
+    "base": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_mm3": 108606.42,
+      "bbox_mm": [
+        170.0,
+        126.0,
+        38.0
+      ]
+    },
+    "lid": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_mm3": 97685.01,
+      "bbox_mm": [
+        170.0,
+        110.0,
+        7.0
+      ]
+    },
+    "zip_tie_mount": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_mm3": 42911.77,
+      "bbox_mm": [
+        170.0,
+        110.0,
+        11.2
+      ]
+    }
+  },
+  "fit_assumptions": {
+    "esp_pcb": "25.4 x 48.26 plus 5.4 antenna / 3 USB overhang allowances",
+    "hx711_pcb": "nominal 34 x 21; not yet measured",
+    "usb_breakout": "Cermant B0CB395L99 listing: PCB 12 x 15 x 1.6; socket height allowance; opening 12 x 6, center Z 10.5",
+    "gx16": "16.4 hole; check actual thread, flange, nut and rear length",
+    "fasteners": "User order: Fgruh M3 socket cap bolts; FFVRVSS B0FWCHPY4F size chart shows 6 mm long / 4.2 mm OD M3 inserts. Nominal cap head 5.5 x 3 mm. Verify bore with heat-set coupon.",
+    "mount_ties": "Flat cable-tie strip up to 7.6 wide x 2 thick. Buckles remain outside the guide slots. Frame profile and tie length are not specified."
+  },
+  "checks": {
+    "assembled_base_lid_intersection_mm3": 0.0,
+    "ESPBoard_case_intersection_mm3": 0.0,
+    "ESPHeaders_case_intersection_mm3": 0.0,
+    "ESPDualUSB_case_intersection_mm3": 0.0,
+    "HXBoard1_case_intersection_mm3": 0.0,
+    "HXBoard2_case_intersection_mm3": 0.0,
+    "USBPowerPCB_case_intersection_mm3": 0.0,
+    "USBPowerSocket_case_intersection_mm3": 0.0,
+    "connector_pitch_mm": 28.0,
+    "nut_clearance_between_21mm_envelopes_mm": 7.0,
+    "maximum_modelled_electronics_height_mm": 19.0,
+    "lid_underside_mm": 36.2,
+    "fastener_stack": {
+      "bolt": "M3 x 8 socket-head cap",
+      "insert": "M3 x 6 long x 4.2 knurl OD",
+      "bore_diameter_mm": 3.8,
+      "insert_pocket_depth_mm": 6.8,
+      "insert_recess_below_boss_mm": 0.2,
+      "thread_overlap_mm": 5.8,
+      "bolt_tip_above_insert_bottom_mm": 0.2,
+      "head_below_lid_surface_mm": 0.2,
+      "lid_material_under_head_mm": 2.0,
+      "boss_wall_outside_brass_mm": 3.1,
+      "bolt_case_intersections_mm3": 0.0,
+      "washers_under_heads": false
+    },
+    "zip_tie_mount": {
+      "separate_part": true,
+      "assembled_base_adapter_intersection_mm3": 0.0,
+      "mount_bolt": "4 x M3 x 16 socket cap",
+      "additional_inserts": "4 x M3 x 6 long x 4.2 OD, inserted from the underside",
+      "fastener_spacing_mm": [
+        156.0,
+        96.0
+      ],
+      "adapter_height_mm": 11.2,
+      "total_case_with_adapter_height_mm": 54.4,
+      "slot_count": 8,
+      "slot_width_height_mm": [
+        10.0,
+        4.0
+      ],
+      "guide_throat_length_mm": 14.0,
+      "mount_thread_overlap_mm": 6.0,
+      "bolt_tip_clearance_mm": 2.0,
+      "solid_between_top_bottom_bolt_reliefs_mm": 18.0,
+      "tie_paths": [
+        {
+          "axis": "Y",
+          "station_mm": 50.0,
+          "strip_mm": [
+            7.6,
+            2.0
+          ],
+          "interference_mm3": 0.0
+        },
+        {
+          "axis": "Y",
+          "station_mm": 120.0,
+          "strip_mm": [
+            7.6,
+            2.0
+          ],
+          "interference_mm3": 0.0
+        },
+        {
+          "axis": "X",
+          "station_mm": 35.0,
+          "strip_mm": [
+            7.6,
+            2.0
+          ],
+          "interference_mm3": 0.0
+        },
+        {
+          "axis": "X",
+          "station_mm": 75.0,
+          "strip_mm": [
+            7.6,
+            2.0
+          ],
+          "interference_mm3": 0.0
+        }
+      ]
+    },
+    "connector_parameter_recompute": "passed: enlarged to 16.8 mm, then restored",
+    "head_recess_parameter_recompute": "passed: deepened to 3.4 mm, then restored",
+    "insert_bore_parameter_recompute": "passed: enlarged to 3.9 mm, then restored",
+    "adapter_slot_parameter_recompute": "passed: widened to 10.5 mm, then restored",
+    "native_file_reopen_recompute": "passed: three valid closed parts; no error objects; 10 mm guide width and 3.8 mm insert bore restored",
+    "native_default_visibility": "passed: base, mount and references visible; lid and construction hidden",
+    "mount_bolt_electronics_intersection_mm3": 0.0,
+    "reloaded_stl_print_bed_alignment": "passed: base, zip-tie mount and guide test at Z=0",
+    "revision_2_lid_compatible": "passed: R3 lid STL is byte-identical to R2"
+  },
+  "stl_checks": {
+    "base": {
+      "facets": 15062,
+      "watertight": true,
+      "non_manifold": false,
+      "self_intersections": false,
+      "print_bbox_mm": [
+        170.0,
+        126.0,
+        38.0
+      ]
+    },
+    "lid": {
+      "facets": 3212,
+      "watertight": true,
+      "non_manifold": false,
+      "self_intersections": false,
+      "print_bbox_mm": [
+        170.0,
+        110.0,
+        7.0
+      ]
+    },
+    "zip_tie_mount": {
+      "facets": 10416,
+      "watertight": true,
+      "non_manifold": false,
+      "self_intersections": false,
+      "print_bbox_mm": [
+        170.0,
+        110.0,
+        11.2
+      ]
+    }
+  },
+  "fit_coupon": {
+    "gx16_holes_left_to_right_mm": [
+      16.2,
+      16.4
+    ],
+    "usb_opening_mm": [
+      12.0,
+      6.0
+    ]
+  },
+  "hardware_fit_coupon": {
+    "bores_left_to_right_mm": [
+      3.7,
+      3.8,
+      3.9
+    ],
+    "insert_pocket_depth_mm": 6.8,
+    "head_recess_diameter_depth_mm": [
+      6.2,
+      3.2
+    ],
+    "solid": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_mm3": 7807.21,
+      "bbox_mm": [
+        80.0,
+        24.0,
+        12.0
+      ]
+    }
+  },
+  "zip_tie_guide_coupon": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "volume_mm3": 2301.07,
+    "bbox_mm": [
+      18.0,
+      18.0,
+      11.2
+    ]
+  },
+  "status": "CAD and STL geometry validated; physical part fit pending measurement/coupon"
+}

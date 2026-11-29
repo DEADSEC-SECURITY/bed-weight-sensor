@@ -1,0 +1,6 @@
+*.FCBak
+*.kicad_prl
+*.lck
+__pycache__/
+.DS_Store
+downloads/

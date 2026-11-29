@@ -1,0 +1,19 @@
+{
+  "controller": "ESP32-H2 DevKitM-1",
+  "hx711_corners": {
+    "dout_gpio": 10,
+    "clock_gpio": 11,
+    "channel": "A",
+    "gain": 128,
+    "supply_v": 3.3
+  },
+  "hx711_center": {
+    "dout_gpio": 12,
+    "clock_gpio": 22,
+    "channel": "A",
+    "gain": 128,
+    "supply_v": 3.3,
+    "optional": true
+  },
+  "radio_note": "H2 has no Wi-Fi; Home Assistant transport/firmware is a separate task."
+}

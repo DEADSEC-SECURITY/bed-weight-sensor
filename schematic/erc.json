@@ -1,0 +1,46 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-29T13:47:24",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/0b6e4ae8-a405-51f0-a81d-c674cadc4514",
+            "violations": []
+        },
+        {
+            "path": "/Corner load-cell bridge/",
+            "uuid_path": "/0b6e4ae8-a405-51f0-a81d-c674cadc4514/331748c5-cae0-58f5-9ce0-4ab3845a79ad",
+            "violations": []
+        },
+        {
+            "path": "/Center load-cell bridge/",
+            "uuid_path": "/0b6e4ae8-a405-51f0-a81d-c674cadc4514/42d73200-36f5-5c02-b9ed-583c039ec5e2",
+            "violations": []
+        }
+    ],
+    "source": "bed-weight-sensor.kicad_sch"
+}

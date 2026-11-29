@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "BedSensor") (type "KiCad") (uri "${KIPRJMOD}/BedSensor.kicad_sym") (options "") (descr "Existing modules and three-wire sensor harness")))

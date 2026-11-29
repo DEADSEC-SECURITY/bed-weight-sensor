@@ -1,0 +1,50 @@
+BED-FRAME ZIP-TIE MOUNT / R3
+All dimensions in millimeters.
+
+DETACHABLE BED-FRAME ZIP-TIE MOUNT
+Print bed-frame-zip-tie-mount.stl as a separate piece. The flat frame face
+lies on the print bed, with the raised guide loops and screw spacers up.
+The exported STL is already positioned at Z=0 for this orientation.
+
+The 170 x 110 open frame has eight SHORT 10 wide x 4 high guide slots,
+14 long through their supporting rails, with 0.8 corner radii. The center
+window is 142 x 82, giving finger access while threading the ties. The
+roof above each guide is 2 thick; the frame rails are 5.2 thick. The top
+surfaces contact the underside of the sensor box when bolted together.
+
+Use TWO cable ties through matching guide pairs, in either direction:
+- Front-to-rear routes are at X=50 and 120.
+- Left-to-right routes are at Y=35 and 75.
+The guides allow flat tie strips up to 7.6 wide and 2 thick. Verify actual
+ties with zip-tie-guide-test.stl. Buckles stay OUTSIDE the guide tunnels.
+Feed each tie through one guide, across the accessible center opening,
+and out the opposite guide. Wrap it around the bed-frame rail, close it,
+and snug it without bending or crushing the printed guides. Select the
+route and tie length to suit the actual bed-frame rail profile. The CAD
+does not prescribe the rail diameter or certify a mechanical load rating.
+
+ATTACHING THE MOUNT TO THE BOX
+Use the REVISION 3 base, which has four additional insert pockets opening
+from its UNDERSIDE. Four additional M3 inserts, 6 long / 4.2 knurl OD,
+heat-set from below into the existing solid corner posts. Set them 0.2
+below the exterior base surface. They are separate from the lid inserts:
+eight inserts total for a complete box with detachable mounting frame.
+There is 18 of solid plastic between the top and bottom bolt-end reliefs.
+
+With electronics removed, heat-set the underside inserts and allow them
+to cool. Align the mount's raised spacers against the case underside.
+Fit FOUR M3 x 16 SOCKET-HEAD CAP bolts from the bottom of the mount into
+the underside inserts. No washers under these recessed heads. The bolt
+centers are 156 x 96 apart, matching the case's four corner posts. The
+heads are 0.2 recessed below the frame's contact face. Use light hand torque.
+The M3 x 16 bolts engage all 6 of insert length; the ends pass 1.8 beyond
+the inserts into the dedicated 3.4-diameter reliefs, with 2 tip clearance.
+The bolts remain within the case's solid corner posts, away from the boards.
+
+Install the mount screws BEFORE tying the assembly to the bed frame.
+Keep cables and external plugs accessible when selecting its position.
+The existing outer mounting ears remain available for other fasteners.
+The frame is a detachable accessory; print the lid and base separately.
+
+
+See BUILD_NOTES.txt for complete box and fit-test instructions.

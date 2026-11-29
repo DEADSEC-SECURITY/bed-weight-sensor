@@ -1,0 +1,37 @@
+{
+  "kicad_version": "10.0.8",
+  "sheets": 3,
+  "erc_violations": 0,
+  "component_count": 21,
+  "checks": {
+    "power_rails_and_GPIO_mapping": "passed",
+    "all_5_connector_pinouts": "passed",
+    "controller_end_shields_on_GND": "passed",
+    "corner_topology_matches_SparkFun": "passed",
+    "center_completion_resistors": "passed",
+    "balanced_unloaded_ideal_bridges": "passed",
+    "positive_response_for_each_of_5_sensors": "passed",
+    "equal_corner_sensitivity": "passed"
+  },
+  "ideal_bridge_test": {
+    "excitation_v": 3.0,
+    "nominal_arm_ohms": 1000.0,
+    "active_arm_change_ohms": 1.0,
+    "differential_response_v": {
+      "LC1": 0.0003749062734317299,
+      "LC2": 0.0003749062734317299,
+      "LC3": 0.0003749062734317299,
+      "LC4": 0.0003749062734317299,
+      "LC5": 0.0007496251874063997
+    },
+    "corner_small_signal_superposition_relative_error": 0.00024987506256570087,
+    "interpretation": "Connectivity / polarity model only; not measured sensor calibration or an accuracy claim."
+  },
+  "physical_checks_pending": [
+    "Identify sensor center tap and normalize A/B using center test port.",
+    "Confirm actual devkit header labels and HX711 terminal labels.",
+    "Verify HX711 E+ to E- excitation is within chip range at 3.3V module power.",
+    "Verify USB-C breakout sink CC resistors or use a proper 5V USB-A-to-C supply.",
+    "Calibrate the two bridge groups separately."
+  ]
+}

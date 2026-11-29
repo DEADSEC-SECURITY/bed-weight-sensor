@@ -1,0 +1,241 @@
+BED SENSOR HUB ENCLOSURE — DETACHABLE ZIP-TIE MOUNT REVISION 3
+All dimensions are millimeters. Created 2026-11-28.
+
+DELIVERABLES
+bed-sensor-enclosure.FCStd — editable native FreeCAD model, with dimension sheet.
+bed-sensor-enclosure.step — base, lid and adapter in their assembled positions.
+bed-frame-zip-tie-mount.stl / .step — SEPARATE printable bed-frame mount.
+zip-tie-guide-test.stl / .step — small guide print to check your actual ties.
+zip-tie-mount-preview.png — mounting frame and screw recesses.
+mount-assembly-preview.png — exploded assembly view.
+bed-sensor-base.stl — base, already oriented open-side-up on Z=0.
+bed-sensor-lid.stl — lid, already oriented exterior-face-down on Z=0.
+connector-usbc-fit-coupon.stl — small connector/USB opening test piece.
+m3-insert-head-fit-coupon.stl / .step — heat-set bore and bolt-head test piece.
+fastener-detail.png — assembled fastener section and hardware coupon preview.
+internal-layout.svg / .png — top layout and dimensions.
+enclosure-preview.png / rear-usbc-preview.png — actual CAD geometry previews.
+dimensions.json / build_enclosure.py — reproducible dimensioned CAD source.
+validation.json — CAD, mesh and clearance verification results.
+
+SIZE AND FIT
+Main closed enclosure body: 170 wide x 110 deep x 43.2 high.
+Base including frame-mounting tabs: 170 wide x 126 deep x 38 high.
+Lid print: 170 x 110 x 7.0, including the downward locating lip.
+Shell walls and floor: 2.4. Lid skin: 5.2. Outer plan corner radius: 5.
+Separate zip-tie mount: 170 x 110 x 11.2.
+Combined height including the attached mount: 54.4.
+The R3 base has four new bottom-facing insert pockets in its corner posts.
+The lid geometry remains compatible with revision 2.
+
+CONTENTS
+One ESP32-H2-DevKitM-1 style development board, with ESP32-H2-MINI-1
+and two USB-C sockets, matching the supplied photo. The bare PCB footprint
+used is 25.4 x 48.26; allowances also cover the antenna and USB overhangs.
+The raised supports have relief below both rows for up to 7 mm of header pins.
+The H2 does not have Wi-Fi; this CAD model does not implement or validate
+its eventual Thread, Zigbee or BLE integration with Home Assistant.
+
+Two nominal 34 x 21 HX711 PCBs, based on the pictured common green modules.
+The actual PCBs have not been measured. The raised mounting rails use nylon
+ties rather than an assumed corner-hole pattern. Check your PCB size and
+underside components before fastening them. Do not pull ties tightly across
+fragile components. Soldered wire ends and header leads need insulation.
+
+Cermant USB-C breakout, Amazon ASIN B0CB395L99. The manufacturer's listing
+states a 12 x 15 x 1.6 PCB. The cradle has 0.4 clearance per side, a raised
+support pad, two side guides, a rear stop, and a nylon-tie tunnel behind
+the socket. The socket is aimed at the rear wall.
+
+Rear USB-C opening: 12 wide x 6 high, center 10.5 above the exterior base.
+The external 18 x 10 shoulder relief leaves 1.2 of wall at the opening.
+Socket body dimensions and actual socket center height are not specified
+in the listing. Verify with the coupon and dry fit. USBPadHeight and
+USBHoleCenterZ are editable; thin shims may be used when necessary.
+This design uses a rectangular clearance opening, not a tight snap fit.
+
+Five GX16-4 PANEL-MOUNT connectors, as selected in the conversation.
+Five 16.4 circular openings, 28 center-to-center pitch, center height 19.
+Connector centers are X = 29, 57, 85, 113, 141 across the 170 wide case.
+Approximate 21 mm nut envelopes were checked for spacing. A 30 mm deep
+zone at the front is reserved for connector backs and wiring.
+The connector shapes in the CAD model are GENERIC reference envelopes,
+not exact manufacturer models. Verify the actual connector threads,
+nut size, shoulder, rear protrusion, anti-rotation flat and cable entry.
+The printed wall is clamped between the shoulder and retaining nut;
+no glue should be needed for the panel connectors.
+
+The enclosure is a fit-check prototype, not a claim of physical testing.
+It is intended for indoor low-voltage electronics and is not waterproof.
+
+DETACHABLE BED-FRAME ZIP-TIE MOUNT
+Print bed-frame-zip-tie-mount.stl as a separate piece. The flat frame face
+lies on the print bed, with the raised guide loops and screw spacers up.
+The exported STL is already positioned at Z=0 for this orientation.
+
+The 170 x 110 open frame has eight SHORT 10 wide x 4 high guide slots,
+14 long through their supporting rails, with 0.8 corner radii. The center
+window is 142 x 82, giving finger access while threading the ties. The
+roof above each guide is 2 thick; the frame rails are 5.2 thick. The top
+surfaces contact the underside of the sensor box when bolted together.
+
+Use TWO cable ties through matching guide pairs, in either direction:
+- Front-to-rear routes are at X=50 and 120.
+- Left-to-right routes are at Y=35 and 75.
+The guides allow flat tie strips up to 7.6 wide and 2 thick. Verify actual
+ties with zip-tie-guide-test.stl. Buckles stay OUTSIDE the guide tunnels.
+Feed each tie through one guide, across the accessible center opening,
+and out the opposite guide. Wrap it around the bed-frame rail, close it,
+and snug it without bending or crushing the printed guides. Select the
+route and tie length to suit the actual bed-frame rail profile. The CAD
+does not prescribe the rail diameter or certify a mechanical load rating.
+
+ATTACHING THE MOUNT TO THE BOX
+Use the REVISION 3 base, which has four additional insert pockets opening
+from its UNDERSIDE. Four additional M3 inserts, 6 long / 4.2 knurl OD,
+heat-set from below into the existing solid corner posts. Set them 0.2
+below the exterior base surface. They are separate from the lid inserts:
+eight inserts total for a complete box with detachable mounting frame.
+There is 18 of solid plastic between the top and bottom bolt-end reliefs.
+
+With electronics removed, heat-set the underside inserts and allow them
+to cool. Align the mount's raised spacers against the case underside.
+Fit FOUR M3 x 16 SOCKET-HEAD CAP bolts from the bottom of the mount into
+the underside inserts. No washers under these recessed heads. The bolt
+centers are 156 x 96 apart, matching the case's four corner posts. The
+heads are 0.2 recessed below the frame's contact face. Use light hand torque.
+The M3 x 16 bolts engage all 6 of insert length; the ends pass 1.8 beyond
+the inserts into the dedicated 3.4-diameter reliefs, with 2 tip clearance.
+The bolts remain within the case's solid corner posts, away from the boards.
+
+Install the mount screws BEFORE tying the assembly to the bed frame.
+Keep cables and external plugs accessible when selecting its position.
+The existing outer mounting ears remain available for other fasteners.
+The frame is a detachable accessory; print the lid and base separately.
+
+LID FASTENERS — MATCHED TO YOUR M3 HARDWARE
+Use four M3-0.5 x 8 socket-head cap bolts from the Fgruh kit and four
+M3 inserts with 6 length / 4.2 maximum knurl OD from the FFVRVSS kit.
+The insert kit's size chart lists M3 insert lengths 3, 4, 5, 6 and 7.
+This revision intentionally selects the 6 mm length; do not mix lengths.
+
+Each 10.4 OD post has a 3.8 starting bore, 6.8 deep, with a 0.3 entry
+chamfer. A 3.4 central bolt-end relief continues to 10 depth. The larger
+insert pocket stops above the relief. The reference brass OD is wider
+than the printed bore because it is HEAT SET into the softened plastic.
+There is 3.1 of nominal plastic outside the 4.2 brass knurl envelope.
+The bore is a starting fit, not a manufacturer-certified hole specification.
+Use the coupon to select the hole that installs upright without excessive
+force, bulging, or rotation after cooling; change InsertBoreDiameter if needed.
+
+Lid recesses are CYLINDRICAL COUNTERBORES, 6.2 diameter x 3.2 deep.
+They suit nominal 5.5 diameter x 3.0 high M3 socket cap heads. The lid is
+5.2 thick, leaving 2.0 of solid material under the head. The screw's head
+sits 0.2 below the outer surface. Do not put washers under these heads.
+The M3 x 8 bolt overlaps the selected insert by 5.8; its tip is 0.2 above
+the insert's bottom. The empty pocket extends a further 0.6 below that
+insert. These are nominal CAD dimensions; verify the actual hardware.
+
+M3 INSERT / HEAD FIT COUPON
+Print m3-insert-head-fit-coupon.stl flat, posts pointing up.
+The three round posts have 3.7, 3.8 and 3.9 bores LEFT TO RIGHT, with the
+rectangular bolt-head sample on the RIGHT. The bore pockets have the same
+6.8 depth and entry chamfer as the base. Heat-set a spare M3 x 6 insert.
+The right pad checks head clearance and recess depth using an M3 socket
+cap bolt. It is a separate fit sample, not a bolt-through joint fixture.
+The bolt head should sit at or just below the surface without a washer.
+
+CONNECTOR / USB FIT COUPON
+Print connector-usbc-fit-coupon.stl on its flat back.
+The two circular holes are 16.2 and 16.4, LEFT TO RIGHT when the circles
+are on the left and the rectangular USB-C opening is on the right.
+The rectangular opening is 12 x 6. Compare against your actual parts.
+If 16.2 is preferable, edit ConnectorDiameter and rebuild before printing
+the base. Do not force the threaded part through an undersized opening.
+
+PRINTING STARTING POINT
+Base: open side up, floor on the build plate.
+Lid: exterior face down, locating lip upward; supplied STL is pre-oriented.
+PETG or PLA, 0.20 layer height, at least four perimeters, 15–25% infill.
+The mount has 10 mm bridges over its tie-guide openings. Inspect the first
+roof layers in the slicer and the small guide coupon before printing the
+whole frame. Use at least four perimeters and six top/bottom layers for
+the frame. The base has short bridge spans at the wire-tie tunnels and horizontal
+connector/USB openings. Use the printer's bridge settings and inspect
+these openings. Add local supports only if your printer needs them.
+Adjust dimensional compensation for your printer based on the coupon.
+
+ASSEMBLY
+1. Print the guide, connector and insert coupons. Verify the actual ties,
+   connectors and hardware. Print the REVISION 3 base, lid and separate
+   zip-tie mount. The R2 lid is also compatible; the base must be R3.
+2. Before installing electronics, heat-set four M3 inserts into the top
+   corner-post pockets and four into the new underside pockets. Use the
+   6 mm length / 4.2 knurl OD from the FFVRVSS assortment. Keep each insert
+   upright and set it 0.2 below its entry surface. Use an appropriate tip
+   and temperature for the material. Let them cool before fitting boards.
+   Attach the separate frame with four M3 x 16 bolts from below.
+3. Install the five panel connectors with their retaining nuts. Insulate
+   solder joints and leave finger/tool access around the nuts.
+4. Fit the ESP and HX711 boards to their supports with <= 2.5 wide nylon
+   ties. Use the transverse tunnels. Keep the ESP antenna end clear.
+5. Fit the USB breakout to its cradle, verify the socket alignment and
+   secure it with a nylon tie behind the socket. A small removable adhesive
+   pad can supplement retention if needed; keep adhesive out of the socket.
+6. Finish wiring and check it before applying low-voltage USB power.
+   Connector signals are not mapped to wire colors by this CAD model.
+   The fourth panel contact may carry the cable shield to board GND;
+   leave cable shields isolated at the sensor feet as discussed.
+7. Close with four M3 x 8 SOCKET-HEAD CAP bolts, measured under the head.
+   No washers beneath these recessed heads. Tighten with light hand torque.
+   Do not use the old flat-head revision 1 hardware or force a cold insert.
+8. Feed two ties through paired guide slots and around the bed-frame rail.
+   Keep buckles outside the guide tunnels. Snug the ties and inspect the
+   printed loops. The old mounting ears accept 4.5 clearance fasteners.
+
+The open space behind the HX711 boards is intentionally available for
+bridge-completion resistors and insulated wire junctions. It is not a
+third sensor board or a complete electrical schematic.
+
+EDITING
+Open .FCStd in FreeCAD. The Dimensions spreadsheet controls shell dimensions,
+connector openings, USB opening and cradle, supports, insert bores, bolt-head
+recess diameter/depth, screws, lip fit, and zip-tie-frame slot dimensions.
+Construction holds the linked primitive/boolean history. PrintableParts
+contains Base, Lid and ZipTieAdapter. ReferenceParts holds NON-PRINTABLE
+component and brass-insert shapes.
+The default view shows the open base and attached mounting frame with
+component references; the lid is hidden. Export Base, Lid and ZipTieAdapter
+SEPARATELY for printing. The provided STLs are already oriented for printing.
+
+Reference component models and recessed number graphics are static examples.
+For a completely refreshed document after moving components or changing
+connector pitch, edit dimensions.json and run build_enclosure.py with
+FreeCAD's Python modules available. Close an existing BedSensorEnclosure
+document before rebuilding. Native parameter edits still update the fit-
+critical CSG shapes without requiring the source script.
+
+VERIFICATION
+Each enclosure part must be one valid closed CAD solid. Exported meshes
+are checked for watertightness, non-manifold edges and self-intersections.
+The assembled lid and base have zero interfering volume. PCB reference
+shapes, modeled ESP header pins and USB sockets are checked for collisions
+with the case. Connector-hole, insert-bore and head-recess parameter changes are recomputed
+and restored. Nominal M3 bolt references are checked for case collisions,
+flush head seating, thread overlap and material beneath the head.
+The mounting frame is checked for interference with the box and bolts.
+Four virtual 7.6 x 2 tie strips pass fully through both guide pairs without
+collisions. The slot parameter is edited, recomputed and restored. These
+are geometric checks, not physical strength tests.
+Physical printer tolerances and the real components still require a fit test.
+
+DIMENSION SOURCES
+https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32h2/esp32-h2-devkitm-1/user_guide.html
+https://dl.espressif.com/dl/schematics/esp32-h2-devkitm-1_v1.2_pcb_layout.pdf
+https://www.amazon.com/dp/B0CB395L99
+https://www.amazon.com/dp/B07GZFQDNS
+https://www.amazon.com/dp/B0FWCHPY4F (FFVRVSS size/quantity image)
+https://www.amazon.com/dp/B0FGV5FCBN (Fgruh M3 bolt kit)
+https://www.accu.co.uk/api/product-datasheet?id=642039 (nominal M3 cap head)
+Hardware assortment dimensions checked against the selected M3 parts.
+
